@@ -1,0 +1,114 @@
+{
+  "trip": {
+    "destination": "Kyoto, Japan",
+    "num_days": 3,
+    "start_date": null,
+    "end_date": null,
+    "travel_style": "relaxed",
+    "budget_level": "mid-range"
+  },
+  "overview": "A relaxed 3-day journey through Kyoto's timeless beauty, balancing iconic temples and shrines with peaceful bamboo groves and traditional geisha districts. This mid-range itinerary allows plenty of time to savour kaiseki cuisine, matcha treats, and the city's serene atmosphere without rushing.",
+  "generated_at": "2026-03-15T15:16:30.671573",
+  "search_duration_seconds": 10.560356140136719,
+  "generation_duration_seconds": 156.14518809318542,
+  "total_duration_seconds": 166.70554423332214,
+  "places_found": 15,
+  "days": [
+    {
+      "day_number": 1,
+      "date_label": "Day 1",
+      "theme": "Golden Pavilions and Geisha Evenings",
+      "daily_tip": "Use Google Maps for navigation — it's incredibly accurate for Kyoto's buses and trains, and will save you time and confusion.",
+      "activities": [
+        {
+          "time_slot": "morning",
+          "place_name": "Kinkaku-ji Temple (Golden Pavilion)",
+          "activity_description": "Start your Kyoto adventure at the stunning Golden Pavilion, where gold leaf covers the top two floors and reflects beautifully in the surrounding pond. Stroll through the temple's peaceful gardens and take in the classic Zen landscape design. Arrive early to beat the midday crowds and enjoy the tranquil atmosphere.",
+          "estimated_duration_hours": 2.5,
+          "estimated_cost": "¥500 entry",
+          "travel_tip": "Take bus #101 or #205 from Kyoto Station directly to Kinkaku-ji; buses are cheap, reliable, and impressively on time in Kyoto."
+        },
+        {
+          "time_slot": "afternoon",
+          "place_name": "Nishiki Market",
+          "activity_description": "Explore the 'Kitchen of Kyoto' — a narrow, five-block shopping street lined with over 100 vendors selling pickles, fresh seafood, matcha sweets, and local delicacies. Sample tsukemono (pickles), yuba (tofu skin), and freshly grilled seafood skewers as you wander. This is the perfect place to experience Kyoto's food culture and pick up unique souvenirs.",
+          "estimated_duration_hours": 2.0,
+          "estimated_cost": "¥1,500-¥3,000 for tastings",
+          "travel_tip": "Bring cash — many small vendors and street food stalls don't accept credit cards."
+        },
+        {
+          "time_slot": "evening",
+          "place_name": "Gion District",
+          "activity_description": "Wander through Kyoto's famous geisha district as lanterns begin to glow along Hanami-koji Street. Admire traditional wooden machiya houses, peek into tea houses, and if you're lucky, spot a geiko or maiko on their way to an evening appointment. End with dinner at a local izakaya or kaiseki restaurant to savour Kyoto's refined cuisine.",
+          "estimated_duration_hours": 3.0,
+          "estimated_cost": "¥3,000-¥6,000 for dinner",
+          "travel_tip": "Visit Gion around dusk for the best atmosphere and lighting; be respectful if you see geiko or maiko — no blocking their path for photos."
+        }
+      ]
+    },
+    {
+      "day_number": 2,
+      "date_label": "Day 2",
+      "theme": "Bamboo Groves and Mountain Serenity",
+      "daily_tip": "Take your time today — the relaxed pace allows you to truly appreciate Arashiyama's natural beauty and Kyoto's culinary traditions without rushing.",
+      "activities": [
+        {
+          "time_slot": "morning",
+          "place_name": "Arashiyama Bamboo Grove",
+          "activity_description": "Walk through the otherworldly Arashiyama Bamboo Grove early in the morning, when sunlight filters through towering bamboo stalks and the crowds are thinnest. Though short, the path is visually stunning and offers a quintessentially Japanese experience. Afterwards, explore nearby Tenryu-ji Temple and its beautiful Zen garden.",
+          "estimated_duration_hours": 3.0,
+          "estimated_cost": "¥500 for Tenryu-ji garden entry",
+          "travel_tip": "Arrive before 9am to experience the bamboo grove with minimal crowds; take the JR Sagano Line from Kyoto Station to Saga-Arashiyama Station."
+        },
+        {
+          "time_slot": "afternoon",
+          "place_name": "Arashiyama Riverside and Local Cafés",
+          "activity_description": "Enjoy a leisurely riverside lunch with views of the iconic Togetsukyo Bridge and surrounding mountains. Explore small craft shops, browse for traditional ceramics and textiles, and treat yourself to matcha soft-serve or wagashi (traditional sweets) at one of the charming cafés. This is a perfect opportunity to relax and soak in the atmosphere.",
+          "estimated_duration_hours": 2.5,
+          "estimated_cost": "¥2,000-¥4,000 for lunch and treats",
+          "travel_tip": "Consider trying yudofu (tofu hot pot), a Kyoto specialty particularly popular in Arashiyama, at a mid-range restaurant with river views."
+        },
+        {
+          "time_slot": "evening",
+          "place_name": "Pontocho Alley",
+          "activity_description": "Stroll down this atmospheric narrow alley lined with traditional wooden buildings, paper lanterns, and intimate restaurants overlooking the Kamogawa River. Choose from yakitori joints, ramen shops, or upscale kaiseki establishments for dinner. The alley's old Kyoto charm and riverside setting create an unforgettable dining experience.",
+          "estimated_duration_hours": 2.5,
+          "estimated_cost": "¥3,000-¥5,000 for dinner",
+          "travel_tip": "Some restaurants require reservations; walk through once to browse menus before deciding, and remember many places are cash-only."
+        }
+      ]
+    },
+    {
+      "day_number": 3,
+      "date_label": "Day 3",
+      "theme": "Thousand Gates and Temple Tranquility",
+      "daily_tip": "This is your last full day, so leave some buffer time for spontaneous discoveries and unhurried temple visits — Kyoto rewards those who wander slowly.",
+      "activities": [
+        {
+          "time_slot": "morning",
+          "place_name": "Fushimi Inari Shrine",
+          "activity_description": "Hike through thousands of vermillion torii gates winding up Mount Inari, one of Kyoto's most iconic and photographable sights. You don't need to reach the summit — even the first 30-45 minutes offer incredible scenery and fox guardian statues. Visit early to avoid peak crowds and enjoy the mystical atmosphere.",
+          "estimated_duration_hours": 3.0,
+          "estimated_cost": "Free",
+          "travel_tip": "Take the JR Nara Line from Kyoto Station to Inari Station (5 minutes); wear comfortable shoes as the path is uneven and climbs steadily."
+        },
+        {
+          "time_slot": "afternoon",
+          "place_name": "Kiyomizu-dera Temple",
+          "activity_description": "Visit this UNESCO World Heritage temple perched on a hillside with sweeping views over Kyoto. Walk the wooden stage that juts out from the main hall, drink from the sacred Otowa Waterfall for good fortune, and explore the surrounding Higashiyama district with its preserved streets and traditional shops. The approach streets (Sannenzaka and Ninenzaka) are perfect for souvenir shopping.",
+          "estimated_duration_hours": 2.5,
+          "estimated_cost": "¥400 entry, plus ¥1,000-¥2,000 for shopping",
+          "travel_tip": "The walk uphill from the bus stop is steep; take your time and stop at tea houses along the way for refreshment and rest."
+        },
+        {
+          "time_slot": "evening",
+          "place_name": "Kyoto Station Area",
+          "activity_description": "Return to Kyoto Station for your final evening and explore the station's impressive architecture and rooftop Sky Garden for sunset city views. Enjoy a farewell dinner at one of the many restaurants in the station building or nearby — from affordable ramen and karaage to quality sushi and tempura. Browse the extensive food halls and souvenir shops for last-minute gifts.",
+          "estimated_duration_hours": 2.5,
+          "estimated_cost": "¥2,000-¥4,000 for dinner",
+          "travel_tip": "The Cube and Isetan department store in Kyoto Station have excellent food halls (depachika) on the basement floors — perfect for picking up beautiful bento boxes or omiyage."
+        }
+      ]
+    }
+  ]
+}
